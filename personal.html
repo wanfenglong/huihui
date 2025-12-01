@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人网页 | 现代专业主页</title>
+  <meta name="description" content="一页式现代个人主页，包含关于我、技能、项目、经历与联系方式。">
+  <link rel="icon" href="assets/images/placeholder.svg">
+  <link rel="stylesheet" href="assets/css/personal.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="avatar" aria-hidden="true">✦</div>
+      <div>
+        <div class="brand-name">[你的姓名]</div>
+        <div class="brand-role">[职业/身份]</div>
+      </div>
+    </div>
+    <nav class="main-nav" aria-label="主导航">
+      <a href="#hero">首页</a>
+      <a href="#about">关于</a>
+      <a href="#skills">技能</a>
+      <a href="#portfolio">项目</a>
+      <a href="#experience">经历</a>
+      <a href="#blog">博客</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="theme-toggle" aria-label="切换深浅色模式">
+        <span class="icon-sun" aria-hidden="true">☀️</span>
+        <span class="icon-moon" aria-hidden="true">🌙</span>
+      </button>
+      <a class="button ghost" href="#contact">与我合作</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="section hero">
+      <div class="hero-content">
+        <p class="eyebrow">Portfolio · 2024-2025</p>
+        <h1>[你的姓名]</h1>
+        <p class="subtitle">[一句话简介]</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#portfolio">查看作品</a>
+          <a class="button ghost" href="#contact">立即联系</a>
+        </div>
+        <div class="hero-metrics">
+          <div>
+            <div class="metric">8+</div>
+            <p>年专业经验</p>
+          </div>
+          <div>
+            <div class="metric">50+</div>
+            <p>上线项目</p>
+          </div>
+          <div>
+            <div class="metric">15</div>
+            <p>合作品牌</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="floating-card">
+          <p>下一代体验</p>
+          <strong>Design · Build · Iterate</strong>
+          <span>现代、性能、可扩展</span>
+        </div>
+        <div class="glow"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section two-col">
+      <div>
+        <p class="eyebrow">关于我</p>
+        <h2>打造以用户为中心的数字体验</h2>
+        <p>在这里填写你的背景介绍与专业领域。例如：拥有前端开发与产品设计双重经验，擅长将复杂需求拆解为高效的产品方案，同时注重设计与工程实现的平衡。</p>
+        <p>再补充一段个人特点：如数据驱动决策、跨团队沟通顺畅、热爱探索前沿技术（AI、Web3、3D），并保持持续学习的习惯。</p>
+        <div class="pill-row">
+          <span class="pill">可提供：产品策略</span>
+          <span class="pill">可提供：设计系统</span>
+          <span class="pill">可提供：端到端交付</span>
+        </div>
+      </div>
+      <div class="card highlight">
+        <div class="stat">
+          <div class="stat-number">[城市/远程]</div>
+          <p>所在城市 / 工作模式</p>
+        </div>
+        <div class="stat">
+          <div class="stat-number">[行业领域]</div>
+          <p>专注行业</p>
+        </div>
+        <div class="stat">
+          <div class="stat-number">[可加入时间]</div>
+          <p>可开始合作时间</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">技能栈</p>
+          <h2>核心技能与工具</h2>
+          <p class="muted">围绕产品设计、前端工程和项目管理的综合能力，可根据需要自行调整列表。</p>
+        </div>
+        <a class="button ghost" href="#experience">查看经历</a>
+      </div>
+      <div class="skills-grid">
+        <article class="card" data-animate>
+          <h3>前端工程</h3>
+          <ul class="tag-list">
+            <li>JavaScript / TypeScript</li>
+            <li>React / Next.js</li>
+            <li>Node.js / Express</li>
+            <li>性能优化 / SEO</li>
+          </ul>
+          <div class="progress"><span style="width: 90%"></span></div>
+        </article>
+        <article class="card" data-animate>
+          <h3>产品与设计</h3>
+          <ul class="tag-list">
+            <li>UI/UX 体系</li>
+            <li>Figma / Sketch</li>
+            <li>Design System</li>
+            <li>用户研究 / A/B</li>
+          </ul>
+          <div class="progress"><span style="width: 85%"></span></div>
+        </article>
+        <article class="card" data-animate>
+          <h3>项目管理</h3>
+          <ul class="tag-list">
+            <li>敏捷迭代</li>
+            <li>跨团队沟通</li>
+            <li>OKR / 里程碑</li>
+            <li>风险控制</li>
+          </ul>
+          <div class="progress"><span style="width: 80%"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">项目作品集</p>
+          <h2>精选 3 个代表性案例</h2>
+        </div>
+        <span class="muted">根据需要替换标题、简介、技术栈与亮点</span>
+      </div>
+      <div class="cards-grid">
+        <article class="card project" data-animate>
+          <div class="project-tags">Web · B2B</div>
+          <h3>项目 A</h3>
+          <p class="muted">一句话简介：如「为 SaaS 仪表盘打造实时可视化体验」。</p>
+          <p><strong>技术栈：</strong>React, TypeScript, Tailwind, D3.js</p>
+          <p><strong>亮点：</strong>组件化图表、秒级刷新、可定制主题。</p>
+          <a class="button primary" href="#" aria-label="查看项目 A 详情">查看案例</a>
+        </article>
+        <article class="card project" data-animate>
+          <div class="project-tags">移动 · 设计</div>
+          <h3>项目 B</h3>
+          <p class="muted">一句话简介：如「为生活方式品牌设计全新电商体验」。</p>
+          <p><strong>技术栈：</strong>React Native, Zustand, Figma 原子设计</p>
+          <p><strong>亮点：</strong>转化率提升 28%，全链路埋点与可视化分析。</p>
+          <a class="button ghost" href="#" aria-label="查看项目 B 详情">查看案例</a>
+        </article>
+        <article class="card project" data-animate>
+          <div class="project-tags">AI · 创新</div>
+          <h3>项目 C</h3>
+          <p class="muted">一句话简介：如「面向团队的生成式 AI 助理」。</p>
+          <p><strong>技术栈：</strong>Next.js, LangChain, Vercel AI SDK</p>
+          <p><strong>亮点：</strong>自动化工作流、可插拔知识库、响应 < 1s。</p>
+          <a class="button ghost" href="#" aria-label="查看项目 C 详情">查看案例</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">工作经历</p>
+          <h2>里程碑与角色</h2>
+        </div>
+        <span class="muted">按时间或职能排序，突出成果与影响力</span>
+      </div>
+      <div class="timeline" aria-label="工作经历时间线">
+        <article class="timeline-item" data-animate>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">2022 - 至今 · 高级前端 / Tech Lead</div>
+            <h3>公司 / 团队名称</h3>
+            <p>负责核心产品前端架构、性能优化与工程效率提升，指导 5 人小组完成从 0 到 1 的交付。</p>
+          </div>
+        </article>
+        <article class="timeline-item" data-animate>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">2019 - 2022 · 全栈工程师</div>
+            <h3>公司 / 团队名称</h3>
+            <p>主导多端统一设计系统、搭建 CI/CD 流水线，交付多款业务增长型项目。</p>
+          </div>
+        </article>
+        <article class="timeline-item" data-animate>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">2016 - 2019 · 产品设计师</div>
+            <h3>公司 / 团队名称</h3>
+            <p>负责用户研究、信息架构与界面设计，成功推动产品留存率提升与品牌升级。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="blog" class="section">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">博客 / 洞察</p>
+          <h2>输出让思想被看到</h2>
+        </div>
+        <span class="muted">可链接到你的博客、Newsletter 或视频频道</span>
+      </div>
+      <div class="cards-grid">
+        <article class="card" data-animate>
+          <h3>趋势观察</h3>
+          <p class="muted">分享 2024-2025 的设计与前端趋势，包括 AI 生成、微交互与可访问性。</p>
+          <a class="button ghost" href="#">阅读</a>
+        </article>
+        <article class="card" data-animate>
+          <h3>团队实践</h3>
+          <p class="muted">记录真实落地案例：如何在敏捷团队中平衡速度与质量。</p>
+          <a class="button ghost" href="#">阅读</a>
+        </article>
+        <article class="card" data-animate>
+          <h3>个人随笔</h3>
+          <p class="muted">写下日常的灵感、摄影或旅行故事，保持生活与创作的温度。</p>
+          <a class="button ghost" href="#">阅读</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="contact-card">
+        <p class="eyebrow">联系我</p>
+        <h2>一起开启下一次合作</h2>
+        <p class="muted">邮件、社交媒体与即时通讯，保持 24h 内响应。</p>
+        <div class="contact-grid">
+          <div>
+            <div class="contact-label">邮箱</div>
+            <a href="mailto:your@email.com">your@email.com</a>
+          </div>
+          <div>
+            <div class="contact-label">GitHub</div>
+            <a href="https://github.com/" target="_blank" rel="noopener">github.com/your-id</a>
+          </div>
+          <div>
+            <div class="contact-label">LinkedIn</div>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener">linkedin.com/in/your-id</a>
+          </div>
+          <div>
+            <div class="contact-label">其他</div>
+            <span>微信 / Twitter / Telegram</span>
+          </div>
+        </div>
+        <div class="cta-row">
+          <a class="button primary" href="mailto:your@email.com">发送邮件</a>
+          <a class="button ghost" href="#hero">返回顶部</a>
+        </div>
+      </div>
+      <div class="contact-glow" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2024-2025 [你的姓名]. 保留所有权利。</div>
+    <div class="footer-links">
+      <a href="#portfolio">作品集</a>
+      <a href="#blog">博客</a>
+      <a href="#contact">联系</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/personal.js" defer></script>
+</body>
+</html>
